@@ -1,0 +1,3 @@
+from ketnoidb.ketnoi_mysql import ket_noi_mysql
+
+ket_noi_mysql
